@@ -1,0 +1,1 @@
+### Freerium redux store shape
