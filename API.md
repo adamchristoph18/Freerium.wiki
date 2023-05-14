@@ -1,4 +1,4 @@
-### Freerium
+# Freerium
 
 ### Database schema and API documentation
 
