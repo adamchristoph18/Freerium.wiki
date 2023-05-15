@@ -45,12 +45,13 @@
   * be able to upvote/downvote questions that are on the site and not my own.
 
 * As a logged out user, I want to:
-  * be able to see trending questions on the site, but not answers
+  * be able to see trending questions on the site, but not answers.
 
 ## Answers (feature 2)
 
 * As a logged in user, I would like to:
   * be able to respond to other users questions with an answer.
+  * be able to see all of my answers I have submitted on my profile page.
   * be able to update an answer that I have submitted to another users question.
   * be able to delete one of the answers I have submitted.
 
