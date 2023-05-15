@@ -43,6 +43,7 @@
   * be able to delete the questions I have posted.
   * be able to search for questions on the site (all questions).
   * be able to upvote/downvote questions that are on the site and not my own.
+  * be able to add an image to a new question upon creation.
 
 * As a logged out user, I want to:
   * be able to see trending questions on the site, but not answers.
